@@ -22,6 +22,7 @@
 | `creative-divergence` | 开放式任务先发散再收敛的工序 |
 | `find-video-bgm` | 查"这段音乐是什么"：工具链、相似度判据、坑表；配套工具 [find-bgm](https://github.com/Elysia-laoda/find-bgm) |
 | `illustration-to-live2d` | 单图 → 分层 → PSD 修补 → Live2D 绑定导出的流水线 |
+| `novel-revision` | 长稿改定稿的流水线：手写版/AI 扩写版取舍或合并、去 AI 味、校错字、理伏笔、排 docx（含任务书模板与 4 个脚本） |
 | `third-party-skill-audit` | 装第三方技能/插件前的审计清单与输出格式 |
 | `visual-verification-discipline` | 看得到的产物怎么验：结构层优先、像素层稀缺、收敛阈值 |
 | `zcode-host-handover` | 涉及 ZCode 工作区时的交接包读取顺序与只读边界 |
