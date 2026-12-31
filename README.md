@@ -15,7 +15,7 @@
 | `ai-image-generation` | 百炼 DashScope `wan2.2-t2i` 批量出图（白底立绘、跨章统一、断点重跑） |
 | `aliyun-vl` | 视觉操作纪律：分流（vlkit 默认 / Vision Router 兜底）、批量、交叉核对；配套工具 [vlkit](https://github.com/Elysia-laoda/vlkit) |
 | `assertion-selfcheck` | 写断言、读验收结果、给带数字结论时的自查问句 |
-| `bilibili-comments` | 拉 B站评论/视频信息的三条路与限频纪律；配套工具 [find-bgm](https://github.com/Elysia-laoda/find-bgm) |
+| `bilibili-comments` | 拉 B站评论/视频信息的三条路与限频纪律；yt-dlp + ffmpeg + vlkit ASR 的下载/观看视频管线；配套工具 [find-bgm](https://github.com/Elysia-laoda/find-bgm) |
 | `borrow-library-navigation` | 查本机「借鉴库」的分区地图与检索手法 |
 | `code-rendered-video` | 代码成片的旧版入口（已并入 `video-craft`，保留兼容） |
 | `command-guard` | 撞上删除闸门时怎么改写命令；白名单用法。配套插件 [command-guard](https://github.com/Elysia-laoda/command-guard) |
